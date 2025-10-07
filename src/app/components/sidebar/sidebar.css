@@ -1,0 +1,59 @@
+:root{
+  /* Cambia solo este valor para otro color (hex, rgb, etc.) */
+  --sidebar-bg: #111827;        /* gris muy oscuro */
+  --sidebar-text: #ffffff;
+  --sidebar-text-dim: #cbd5e1;   /* gris claro */
+  --sidebar-active-bg: rgba(255,255,255,.12);
+}
+
+.app-sidebar{
+  width: 240px;
+  min-height: 100vh;
+  position: sticky;
+  top: 0;                       /* se queda fija al hacer scroll */
+  background: var(--sidebar-bg);
+  color: var(--sidebar-text);
+  padding: 1rem .75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sidebar-header{
+  padding: .25rem .5rem .75rem;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.brand{
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.nav-link{
+  color: var(--sidebar-text-dim);
+  padding: .5rem .75rem;
+  border-radius: .5rem;
+  display: block;
+  text-decoration: none;
+}
+.nav-link:hover{
+  color: var(--sidebar-text);
+  background: var(--sidebar-active-bg);
+}
+.nav-link.active{
+  color: var(--sidebar-text);
+  background: var(--sidebar-active-bg);
+}
+
+.section-title{
+  display: block;
+  color: var(--sidebar-text-dim);
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  margin: .5rem .5rem;
+}
+.saved .nav-link{ padding-left: 1rem; }
+
+@media (max-width: 991.98px){
+  /* En pantallas pequeñas puedes hacerlo de ancho completo si quieres */
+  .app-sidebar{ width: 100%; min-height: auto; position: static; }
+}
